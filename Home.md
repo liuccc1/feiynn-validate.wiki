@@ -1,7 +1,7 @@
 Welcome to the feiynn-validate wiki!
 
 * 简介
-feiynn-validate是一个后端验证框架，提供一些常用的验证，也支持用户自定义验证。参考了Validation.FO，并在基础上做了一些符合自己公司使用上的改进。
+feiynn-validate是一个后端验证框架，提供一些常用的验证，也支持用户自定义验证。参考了Validation.FO，并在基础上做了一些符合自己公司使用上的改进。验证规则名称与前端验证框架jquery.validate一致。
 * 下载地址
 aaaaaaaaaaaaaaaaaaaaaaaaa
 
