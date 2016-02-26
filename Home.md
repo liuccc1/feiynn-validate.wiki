@@ -13,3 +13,4 @@ aaaaaaaaaaaaaaaaaaaaaaaaa
 </dependency>   
 `
 * 目录
+1. [快速开始](https://github.com/liuccc1/feiynn-validate/wiki/快速开始)
