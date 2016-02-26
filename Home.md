@@ -1,0 +1,12 @@
+Welcome to the feiynn-validate wiki!
+
+1. 简介
+feiynn-validate是一个后端验证框架，提供一些常用的验证，也支持用户自定义验证。参考了Validation.FO，并在基础上做了一些符合自己公司使用上的改进。
+2.下载地址
+aaaaaaaaaaaaaaaaaaaaaaaaa
+<dependency>
+        <groupId>com.feiynn</groupId>
+        <artifactId>feiynn-validate</artifactId>
+        <version>${feiynn-validate-version}</version>
+    </dependency>
+3.目录
